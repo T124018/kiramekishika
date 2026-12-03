@@ -5,13 +5,16 @@ body{
     font-style: normal;
   
       margin: 0%; 
+     background-color: #F1F1F1;
     }
 header{
-    background-image: url(../images/afloimagemart_244454195.jpg);
+    background-image: url(../images/afloimagemart_162464802.jpg);
     background-repeat: no-repeat;
-    background-size: 100%;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
     margin-top: 0%;
-    height: 250px;
+    height: clamp(250px, 32vw, 320px);
 }
 /*navタブレット */
 @media (min-width: 751px){
@@ -129,40 +132,170 @@ nav .inner ul li a:hover{
 }
 }
 .pain h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 180px;
+    box-sizing: border-box;
     text-align: center;
-    line-height: 250px;
-    margin-top: 0%;
-    margin-bottom: 0%;
+    line-height: 1;
+    margin: 0 auto;
     color: #b0cde7;
     font-size: 30px;
 }
+.pain h1 span{
+    background-color: #fff;
+    padding: 4px 8px;
+}
+.pain{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 main{
     margin: 5%;
+    margin-top: 0%;
+    background-color: #F1F1F1;
 }
 /*診療１*/
 .shinryo h1{
-    text-align: center;
-    color: #333333;
-    border-bottom: solid;
-    border-color: #333333;
+    font-size: 2rem;
+    color: #A95348;
     margin: 5%;
 }
-.shinryo .shinryoannai .treat img{
-    border-radius: 100px;
+.shinryo > p{
+    color: #A95348;
+    margin-left: 5%;
+}
+.shinryo .shinryoannai .treat{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: 50px;
+    padding: 20px 17px;
+    margin: 5px;
+    border-radius: 9px;
+    background-color: #FFF3DB;
+    color: #3C3C3C;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+.shinryo .shinryoannai .treat::after{
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #18394A;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #18394A;
+    content: "›";
+    font-size: 0.8rem;
+    line-height: 1;
+}
+.shinryo .shinryoannai .treat:hover{
+    transform: translateY(-1px);
+    background-color: #fff;
+    box-shadow: 0 3px 8px rgba(64, 56, 45, 0.08);
+}
+.shinryo .shinryoannai .treat:focus-visible{
+    outline: 3px solid #A95348;
+    outline-offset: 3px;
 }
 .shinryo .shinryoannai{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 8px 5%;
-    justify-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 8px;
+    width: min(calc(100% - 24px), 1120px);
+    margin: 0 auto;
+}
+.shinryo .treat-panel{
+    box-sizing: border-box;
+    min-width: 0;
+    padding: clamp(12px, 1.8vw, 18px);
+    border-radius: 12px;
+}
+.shinryo .treat-panel--trouble{
+    grid-row: span 2;
+}
+.shinryo .treat-panel--trouble,
+.shinryo .treat-panel--care,
+.shinryo .treat-panel--special{
+    background-color: #fff;
+    border: 2px solid #006450;
+    color: #006450;
+}
+.shinryo .treat-panel-heading{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(64, 56, 45, 0.16);
+}
+.shinryo .treat-panel-heading h2{
+    margin: 0;
+    color: inherit;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+.shinryo .treat-panel-number{
+    font-variant-numeric: tabular-nums;
+}
+.shinryo .treat-panel-heading p{
+    margin: 6px 0 0;
+    color: inherit;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    opacity: 0.78;
+}
+.shinryo .treat-list{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+}
+.shinryo .treat-list--trouble{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .shinryo h2{
     margin: 5%;
     color: #333333;
-    background-image: url(../images/スクリーンショット\ 2025-02-16\ 195717.png );
     background-repeat: no-repeat;
     background-size: 160px;
     background-position: center;
+}
+@media (max-width: 640px){
+    main{
+        margin: 0;
+        padding: 1px 0;
+    }
+    .shinryo h1{
+        font-size: 1.5rem;
+    }
+    .shinryo .shinryoannai{
+        grid-template-columns: minmax(0, 1fr);
+        width: calc(100% - 24px);
+    }
+    .shinryo .treat-panel--trouble{
+        grid-row: auto;
+    }
+    .shinryo .treat-list--trouble{
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 main, footer{
     z-index: 10;
