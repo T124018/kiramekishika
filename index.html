@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>きらめき歯科医院 | 浜松市中央区中郡町 西ヶ崎駅より徒歩３分</title>
-    <link rel="stylesheet" href="./css/index.css">
-    <link rel="stylesheet" href="./css/news.css">
-    <link rel="stylesheet" href="./common/nav.css">
-    <link rel="stylesheet" href="./common/footer.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/news.css">
+    <link rel="stylesheet" href="../common/nav.css">
+    <link rel="stylesheet" href="../common/footer.css">
 
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,7 +41,7 @@
   </div>
     <div class="catchcopy">
       <div class="catchcopy-image">
-        <img src="./images/明るく清潔な歯科診療室.png" alt="歯科診療室">
+        <img src="../images/明るく清潔な歯科診療室.png" alt="歯科診療室">
       </div>
       <div class="catchcopy-text">
         未来の笑顔のために、今できることを<br><br>
@@ -52,67 +52,85 @@
     <div class="interior-gallery" aria-label="院内ギャラリー">
       <div class="interior-track">
         <figure class="interior-photo interior-photo-left">
-          <img src="./images/北欧風のマティスアート廊下.png" alt="北欧風のマティスアート廊下">
+          <img src="../images/北欧風のマティスアート廊下.png" alt="北欧風のマティスアート廊下">
         </figure>
         <figure class="interior-photo interior-photo-right">
-          <img src="./images/北欧風インテリアの水槽コーナー.png" alt="北欧風インテリアの水槽コーナー">
+          <img src="../images/北欧風インテリアの水槽コーナー.png" alt="北欧風インテリアの水槽コーナー">
         </figure>
         <figure class="interior-photo interior-photo-left">
-          <img src="./images/パリの壁画が彩る明るいキッズスペース.png" alt="パリの壁画が彩る明るいキッズスペース">
+          <img src="../images/パリの壁画が彩る明るいキッズスペース.png" alt="パリの壁画が彩る明るいキッズスペース">
+        </figure>
+        <figure class="interior-photo interior-photo-right" aria-hidden="true">
+          <img src="../images/individual-image.jpg" alt="">
         </figure>
 
         <figure class="interior-photo interior-photo-left" aria-hidden="true">
-          <img src="./images/北欧風のマティスアート廊下.png" alt="">
+          <img src="../images/北欧風のマティスアート廊下.png" alt="">
         </figure>
         <figure class="interior-photo interior-photo-right" aria-hidden="true">
-          <img src="./images/北欧風インテリアの水槽コーナー.png" alt="">
+          <img src="../images/北欧風インテリアの水槽コーナー.png" alt="">
         </figure>
         <figure class="interior-photo interior-photo-left" aria-hidden="true">
-          <img src="./images/パリの壁画が彩る明るいキッズスペース.png" alt="">
+          <img src="../images/パリの壁画が彩る明るいキッズスペース.png" alt="">
+        </figure>
+        <figure class="interior-photo interior-photo-right" aria-hidden="true">
+          <img src="../images/individual-image.jpg" alt="">
         </figure>
       </div>
     </div>
     <section class="home-schedule schedule" aria-labelledby="home-schedule-title">
-      <div class="day" id="home-schedule-title">診療時間</div>
-      <table class="schedule-table">
-        <thead>
-          <tr>
-            <th></th>
-            <th>月</th>
-            <th>火</th>
-            <th>水</th>
-            <th>木</th>
-            <th>金</th>
-            <th>土</th>
-            <th>日</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th>09:00 - 13:00</th>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="slash">／</span></td>
-          </tr>
-          <tr>
-            <th>14:30 - 18:00</th>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="slash">／</span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="circle"></span></td>
-            <td><span class="star">★</span></td>
-            <td><span class="slash">／</span></td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="schedule-notes">
-        <p><span class="star">★</span> 土曜日は午前：9:00〜13:00、午後：14:00〜17:30</p>
-        <p>※ 休診日：日／祝（年末年始・お盆・臨時休診あり）</p>
+      <div class="schedule-hours">
+        <div class="day" id="home-schedule-title">診療時間</div>
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>月</th>
+              <th>火</th>
+              <th>水</th>
+              <th>木</th>
+              <th>金</th>
+              <th>土</th>
+              <th>日</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>09:00 - 13:00</th>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="slash">／</span></td>
+            </tr>
+            <tr>
+              <th>14:30 - 18:00</th>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="slash">／</span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="circle"></span></td>
+              <td><span class="star">★</span></td>
+              <td><span class="slash">／</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="schedule-notes">
+          <p><span class="star">★</span> 土曜日は午前：9:00〜13:00、午後：14:00〜17:30</p>
+          <p>※ 休診日：日／祝（年末年始・お盆・臨時休診あり）</p>
+        </div>
+      </div>
+      <div class="clinic-details">
+        <div class="clinic-details-text">
+          <h1>きらめき歯科医院</h1>
+          <h3>TEL. 053-432-6480</h3>
+          <p>静岡県浜松市中央区中郡町766-1</p>
+        </div>
+        <div class="image">
+          <img src="../images/bulding.jpg" alt="外観">
+        </div>
       </div>
     </section>
         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -122,30 +140,8 @@
 <body>
   <!--nav-->
   <div id = "header"></div>
-<script src="./common/common.js"></script>
+<script src="../common/common.js"></script>
 
-  <div class="concept">
-      <div class="concept-copy">
-        <h1>Concept</h1>
-        <h2>お口からはじまる、健やかな毎日。</h2>
-        <p>
-        私たちは、患者様一人ひとりとの対話を大切にし、それぞれのお悩みやご希望、生活スタイルに合わせた治療方法をご提案しています。同じ症状であっても、お口の状態や生活環境は人それぞれ異なります。そのため、丁寧にお話を伺い、患者様にとってより良い治療方法を一緒に考えていくことを大切にしています。
-<br>
-お口の健康は、食事や会話だけでなく、体全体の健康や日々の生活にも深く関わっています。例えば、歯や歯ぐきの状態は全身の健康と関係しており、お口の機能は食べることや話すこと、呼吸などにも関わっています。そのため、私たちは目の前の症状を治療するだけでなく、お口の健康を長く維持していくことや、患者様の毎日の生活、将来の健康まで考えた診療とアドバイスを心がけています。
-<br><br>
-当クリニックには、赤ちゃんからご高齢の方まで、幅広い年齢の患者様にご来院いただいております。それぞれの年代やお口の状態に合わせた診療を行い、ご家族皆様で安心して通っていただける歯科医院を目指しています。
-<br><br>
-また、患者様に安心して通っていただけるよう、院内はアットホームでリラックスできる雰囲気づくりを大切にしています。歯科医院に苦手意識がある方にも、気軽にお悩みを相談していただけるよう、親しみやすく丁寧な対応を心がけています。
-<br><br>
-お口の健康を通して、いつまでも笑顔で健やかな毎日を過ごしていただけるよう、丁寧な歯科医療を提供してまいります。
-        </p>
-      </div>
-      <div class="image">
-        <img src="./images/bulding.jpg" alt="外観">
-      </div>
-  </div>
-
-  
     <main>
       <div class="shinryo"><br>
         <h1>こんな症状でお困りではありませんか？</h1>
@@ -201,7 +197,7 @@
         </div>
 
         <div class="treat-guide-wrap">
-          <a class="treat-guide" href="./htdocks/shinryoannai.html">診療案内</a>
+          <a class="treat-guide" href="../htdocks/shinryoannai.html">診療案内</a>
         </div>
         <!--<h2>食べる力を守ることは、健康を守ること。<br>
           歯並びの土台作りは、子どものうちから。<br>
@@ -271,6 +267,25 @@
           </div>
         </div>
       </section>
+
+      <div class="concept">
+        <div class="concept-copy">
+          <h1>Concept</h1>
+          <h2>お口からはじまる、健やかな毎日。</h2>
+          <p>
+          私たちは、患者様一人ひとりとの対話を大切にし、それぞれのお悩みやご希望、生活スタイルに合わせた治療方法をご提案しています。同じ症状であっても、お口の状態や生活環境は人それぞれ異なります。そのため、丁寧にお話を伺い、患者様にとってより良い治療方法を一緒に考えていくことを大切にしています。
+<br>
+お口の健康は、食事や会話だけでなく、体全体の健康や日々の生活にも深く関わっています。例えば、歯や歯ぐきの状態は全身の健康と関係しており、お口の機能は食べることや話すこと、呼吸などにも関わっています。そのため、私たちは目の前の症状を治療するだけでなく、お口の健康を長く維持していくことや、患者様の毎日の生活、将来の健康まで考えた診療とアドバイスを心がけています。
+<br><br>
+当クリニックには、赤ちゃんからご高齢の方まで、幅広い年齢の患者様にご来院いただいております。それぞれの年代やお口の状態に合わせた診療を行い、ご家族皆様で安心して通っていただける歯科医院を目指しています。
+<br><br>
+また、患者様に安心して通っていただけるよう、院内はアットホームでリラックスできる雰囲気づくりを大切にしています。歯科医院に苦手意識がある方にも、気軽にお悩みを相談していただけるよう、親しみやすく丁寧な対応を心がけています。
+<br><br>
+お口の健康を通して、いつまでも笑顔で健やかな毎日を過ごしていただけるよう、丁寧な歯科医療を提供してまいります。
+          </p>
+        </div>
+      </div>
+
       <div class="instagram1">
         <h1>Instagram</h1>
         <div class="insta-text">
@@ -280,26 +295,26 @@
         </div>
         <div class="carousel">
         <div class="instagram-introduce">
-          <a href="https://www.instagram.com/p/DP74D1pEf0_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-21 140317.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DPCcX-tE6v6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-21 141304.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DQfWT1Zk5K0/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-11-09 142403.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DOdhfJLgSOv/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-21 140224.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DL1WFb9xiEE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-27 121938.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DL1WFb9xiEE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-27 122002.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DIzNiv4hUwW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-27 122018.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DGk2x4sybzH/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-10-27 122040.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DESgOKKSbxc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 094430.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DHlXJ1oTiOh/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 133708.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DHKs2wBx4GZ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 100513.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DFaAhloy_Vf/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 100656.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DG2aGoWR_S1/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 134106.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DFusstdSkeP/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 134331.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/p/DBoOdPQzmrl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 134432.png" alt="instagram"></a>
-          <a href="https://www.instagram.com/reel/C_iHZPlyV1z/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="./images/スクリーンショット 2025-03-25 134454.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DP74D1pEf0_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-21 140317.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DPCcX-tE6v6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-21 141304.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DQfWT1Zk5K0/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-11-09 142403.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DOdhfJLgSOv/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-21 140224.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DL1WFb9xiEE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-27 121938.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DL1WFb9xiEE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-27 122002.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DIzNiv4hUwW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-27 122018.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DGk2x4sybzH/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-10-27 122040.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DESgOKKSbxc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 094430.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DHlXJ1oTiOh/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 133708.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DHKs2wBx4GZ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 100513.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DFaAhloy_Vf/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 100656.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DG2aGoWR_S1/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 134106.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DFusstdSkeP/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 134331.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/p/DBoOdPQzmrl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 134432.png" alt="instagram"></a>
+          <a href="https://www.instagram.com/reel/C_iHZPlyV1z/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="><img src="../images/スクリーンショット 2025-03-25 134454.png" alt="instagram"></a>
         </div>
         
         </div>
-        <script src="./javascript/instagram.js"></script>
+        <script src="../javascript/instagram.js"></script>
         <div class="instagram2"><a href="https://www.instagram.com/kiramekidental/">全ての投稿を見る</a></div>
         <br><br><br>
       </div>
