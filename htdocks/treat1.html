@@ -14,117 +14,109 @@
 <meta name="msapplication-TileColor" content="#ffffff">
 <meta name="theme-color" content="#ffffff">
 </head>
-<header>
+<body>
+  <header>
     <div id="header"></div>
     <script src="../common/common.js"></script>
     <div class="pain">
-        <h1>歯が痛い</h1>
+        <h1><span>歯が痛む</span></h1>
     </div>
-</header>
-<body>
+  </header>
+  <div class="border"></div>
     <main>
-      <div class="top">
+      <div class="top intro">
         <h2>～主な原因と治療内容～</h2>
-          歯の痛みの治療は痛みの原因によって異なります。
-      </div><br><br>
-        <div class="main-cause">
-          <div class="cause-contents">
-            <h2>1.虫歯</h2>
-            <div class="treat">
-              <div>
-                <h3><span>症状</span></h3>
-                <p>
-                  <ul>
-                    <li>冷たいものや甘いものがしみる</li>
-                    <li>噛むとズキっと痛む</li>
-                    <li>何もしなくてもズキズキする</li>
-                  </ul>
-                </p>
-              </div>
-              <div>
-                <h3><span>治療内容</span></h3>
-                虫歯の部分を削り、詰め物をします。進行が進んでいる場合は、神経を取り除く根管治療が必要です。
-              </div>
-          </div><br><br>
-            <img src="../images/afloimagemart_143785954 (1).jpg" alt="虫歯" width="100%" height="100%">
-          </div>
-          <br><br><br><br>
-          <div class="cause-contents">
-            <h2>2.歯周病による痛み</h2>
-            <div class="treat">
-              <div>
-                  <h3><span>症状</span></h3>
-                  <p>
-                    <ul>
-                      <li>歯茎が腫れている・出血する</li>
-                      <li>歯がグラグラする</li>
-                      <li>口臭が気になる</li>
-                    </ul>
-                  
-                  </p>
-              </div>
-              <div class="gazou"><img src="../images/afloimagemart_169825256 (1).jpg" alt="歯周病" width="50%" height="30%"></div>
-                <div>
-                  <h3><span>治療内容</span></h3>
-                  <br>
-                  <div class="btn"><a href="../htdocks/treat3.html">詳しくはこちら</a><br><br></div>
-                </div>
-            </div>
-          </div> 
-          <br><br><br>
-          <div class="cause-contents">
-
-            <h2>3.根尖性歯周炎</h2>
-            <div class="treat">
-              <div>
-                <h3><span>症状</span></h3>
-                <p>
-                  <ul>
-                    <li>強いズキズキとした痛み</li>
-                    <li>噛むと激痛がある</li>
-                    <li>歯茎の腫れ・膿がたまる</li>
-                    <li>発熱や頬の腫れ</li>
-                    <li>リンパの腫れや違和感</li>
-                  </ul><br>
-                  症状が激しい場合は、
-                  早急な処置が必要になります。
-                </p>
-              </div>
-              <div>
-                <h3><span>治療内容</span></h3>
-                膿を排出し、根管を消毒します。<br><br>
-                <img src="../images/afloimagemart_197047370.jpg" alt="歯の根の治療" width="100%" height="100%">
-              </div>
-            </div>
-          </div>
-            <br><br><br>
-          <div class="cause-contents">
-            <div>
-              <h2>4.知覚過敏</h2>
-              <div class="treat">
-                <div>
-                  <h3><span>症状</span></h3>
-                    <p>
-                      <ul>
-                        <li>冷たいものや甘いものがしみるが、痛みがすぐにおさまる</li>
-                        <li>歯ブラシの毛先が当たると痛い</li>
-                      </ul>
-                    </p>
-                </div>
-                <div>
-                  <div class="gazou2"><img src="../images/afloimagemart_283982040.jpg" alt="歯が痛い" width="30%" height="30%"></div>
-                  <h3><span>治療内容</span></h3>  
-                  <br>
-                  <div class="btn"><a href="../htdocks/treat2.html">詳しくはこちら</a><br><br></div>
-                </div>
-            </div>
-          </div>
-          <br><br><br>
-          
+        <p>歯の痛みの治療は、痛みの原因によって異なります。</p>
       </div>
-        <div class="last"><h2><span>まずはご相談ください</span></h2>
-        <p>歯の痛みは放置すると、悪化してしまう可能性があります。少しでも違和感を感じたら、
-          早めの受診をおすすめします。初診の方もお気軽にご相談ください。</p></div>
+
+      <div class="main-cause">
+        <section class="cause-contents">
+          <h2><span class="cause-number">1</span>虫歯</h2>
+          <div class="treat">
+            <div class="info-block">
+              <h3>症状</h3>
+              <ul>
+                <li>冷たいものや甘いものがしみる</li>
+                <li>噛むとズキっと痛む</li>
+                <li>何もしなくてもズキズキする</li>
+              </ul>
+            </div>
+            <div class="info-block">
+              <h3>治療内容</h3>
+              <p>虫歯の部分を削り、詰め物をします。進行が進んでいる場合は、神経を取り除く根管治療が必要です。</p>
+            </div>
+          </div>
+          <img class="cause-image cause-image--contain" src="../images/afloimagemart_143785954 (1).jpg" alt="虫歯の治療イメージ">
+        </section>
+
+        <section class="cause-contents">
+          <h2><span class="cause-number">2</span>歯周病による痛み</h2>
+          <div class="treat">
+            <div class="info-block">
+              <h3>症状</h3>
+              <ul>
+                <li>歯茎が腫れている・出血する</li>
+                <li>歯がグラグラする</li>
+                <li>口臭が気になる</li>
+              </ul>
+            </div>
+            <div class="gazou">
+              <img src="../images/afloimagemart_169825256 (1).jpg" alt="歯周病の治療イメージ">
+            </div>
+            <div class="info-block treatment-link">
+              <h3>治療内容</h3>
+              <div class="btn"><a href="../htdocks/treat3.html">詳しくはこちら</a></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cause-contents">
+          <h2><span class="cause-number">3</span>根尖性歯周炎</h2>
+          <div class="treat">
+            <div class="info-block">
+              <h3>症状</h3>
+              <ul>
+                <li>強いズキズキとした痛み</li>
+                <li>噛むと激痛がある</li>
+                <li>歯茎の腫れ・膿がたまる</li>
+                <li>発熱や頬の腫れ</li>
+                <li>リンパの腫れや違和感</li>
+              </ul>
+              <p class="warning">症状が激しい場合は、早急な処置が必要になります。</p>
+            </div>
+            <div class="info-block">
+              <h3>治療内容</h3>
+              <p>膿を排出し、根管を消毒します。</p>
+              <img class="cause-image" src="../images/afloimagemart_197047370.jpg" alt="歯の根の治療イメージ">
+            </div>
+          </div>
+        </section>
+
+        <section class="cause-contents">
+          <h2><span class="cause-number">4</span>知覚過敏</h2>
+          <div class="treat">
+            <div class="info-block">
+              <h3>症状</h3>
+              <ul>
+                <li>冷たいものや甘いものがしみるが、痛みがすぐにおさまる</li>
+                <li>歯ブラシの毛先が当たると痛い</li>
+              </ul>
+            </div>
+            <div class="gazou2">
+              <img src="../images/afloimagemart_283982040.jpg" alt="知覚過敏の治療イメージ">
+            </div>
+            <div class="info-block treatment-link">
+              <h3>治療内容</h3>
+              <div class="btn"><a href="../htdocks/treat2.html">詳しくはこちら</a></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="last">
+        <h2>まずはご相談ください</h2>
+        <p>歯の痛みは放置すると、悪化してしまう可能性があります。少しでも違和感を感じたら、早めの受診をおすすめします。初診の方もお気軽にご相談ください。</p>
+      </aside>
         
     </main>
 
